@@ -1,0 +1,1 @@
+см  в эвере 3D–карта сигнала Wi–Fi или https://nerd.dirty.ru/3d-karta-signala-wi-fi-673478/
